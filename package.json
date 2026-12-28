@@ -66,9 +66,7 @@
     "webpack": "^5.88.2",
     "webpack-cli": "^5.1.4"
   },
-  "scripts": {
-    "preinstall": "node preinstall.js"
-  },
+  "scripts": {},
   "repository": {
     "type": "git",
     "url": "https://github.com/Leantime/leantime"
